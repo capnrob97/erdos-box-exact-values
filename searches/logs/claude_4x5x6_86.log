@@ -1,0 +1,7 @@
+# program: claude/layer_search.c sha256 1c8aa1a8642e60010fa8ec7143fbf7a086c4799a0be7b1ff9ec49d0e73b4b987
+# start 2026-12-28T14:22:54-05:00
+# arguments: 4 5 6 86 3600 3600 20 30 45 60 72
+4x5x6 N=86: rectangles 60, first layers 10, usable layers 29580, setup 0.0s
+RESULT 4x5x6 N=86: IMPOSSIBLE | done 10 timeouts 0 not started 0 of 10, nodes 23942, 0.0s
+# exit code 0
+# end 2026-12-28T14:22:55-05:00
