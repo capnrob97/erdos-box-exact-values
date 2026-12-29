@@ -9,6 +9,11 @@ and for some families of thin and tall blocks.
 
 - **[Box_blocks_proof.pdf](Box_blocks_proof.pdf)**: the proofs in ordinary mathematics. Start here.
 - **[Box_blocks_Lean_proof.pdf](Box_blocks_Lean_proof.pdf)**: the same text with the Lean lemma and line numbers for each step, and all the Lean files.
+- **The paper** is published as [hexagon:2612.10782](https://hexagonmath.org/2612.10782). The first PDF here has the same text.
+- **The Lean proofs on prove2.me**: [PROVE2ME.md](PROVE2ME.md) has a link for each of the 29 results.
+
+**New in version 1.1 (28 December 2026):** the links to the paper and to prove2.me, and PDFs with the text of the published
+paper. The results, the Lean files, the examples and the search programs are the same as in version 1.0.
 
 ## Results
 
@@ -54,6 +59,7 @@ formulas for seven small bases where it is not. These were already in
 
 - The definitions in `TallBox/Defs.lean` are the same file as in our release of 24 December 2026. If a theorem said anything weaker or different, `Check.lean` would not compile.
 - The Lean proofs use only Lean's three standard axioms. The finite checks are run by Lean itself (`decide +kernel`), not by an outside program.
+- The same proofs are also on [prove2.me](https://prove2.me), which checked them again on its own computers with the same version of Lean. There they are packaged differently: 100 separate theorems and 3 pages of definitions, and six large finite checks are cut into smaller steps to save memory. So the files there are not identical to the files here.
 - `check_examples.py` checks the 19 example blocks in `examples.json` directly. `check_tall.py` checks the examples for tall blocks.
 - `searches/` has the search programs and the complete output of each run. `searches/check_logs.py` checks that no starting layer was skipped.
 
